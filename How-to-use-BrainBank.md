@@ -186,6 +186,22 @@ This is a plugin for Obsidian that allows you to merge notes selected in the con
 
 I am a developer and I often find the need to include UML diagrams in my notes or documents. O havbe been using PlantUML for ages now and this list would not be complete withouut the PlantUML plugin. Please refer to https://github.com/joethei/obsidian-plantuml for details on the plugin and https://plantuml.com/ to know more about PlantUML.
 
+## Custom CSS
+
+![image](https://github.com/febinjoy/brainbank/assets/5850455/1703a264-12d9-4eee-baa7-aae28a4ed517)
+
+I have added 2 custom CSS classes in the vault. It could be found in `Brain Bank\.obsidian\snippets` path. One is used to widen the note in reading view and the other one is used to change the Header colour in the notes. Disabling it will remove the colours from the headers. If you plan to install any themes, disable the header color css.
+
+### With header color - On
+
+![image](https://github.com/febinjoy/brainbank/assets/5850455/0fc1928d-aa8c-45b3-9539-60335e298cbe)
+
+### With Header color - Off
+
+![image](https://github.com/febinjoy/brainbank/assets/5850455/2a20a5ad-2838-4f65-a539-322fd39331d5)
+
+
+
 # Keyboard shortcuts
 
 ![image](https://github.com/febinjoy/brainbank/assets/5850455/34b2663e-3c9d-4d7d-877d-e9ef94372b42)
