@@ -13,6 +13,7 @@ BrainBank is more than just a collection of notes—it’s a dynamic ecosystem t
 6. Folders and notes are colour coded for easy identification in the Explorer view and Graph view
 
 
-![333849246-ddca483d-853a-46a5-b4bc-0133e4ac4f57](https://github.com/febinjoy/brainbank/assets/5850455/7cb630c8-4af9-43aa-b2ff-a5b76e9eeaa0)
+![image](https://github.com/febinjoy/brainbank/assets/5850455/01d4e682-3ae5-48bc-97da-d0059f98a26c)
+
 
 ![333849383-81ef7eb9-fcdd-4aa3-97c9-8c8ba1461b50](https://github.com/febinjoy/brainbank/assets/5850455/dd8aa089-b6c1-478b-b5b4-f0ff0759f1a1)
