@@ -14,5 +14,35 @@ The changes in BrainBench when compared to a default Obsidian vault are as follo
 - Predefined Locations for Saving Notes Automatically:
   - BrainBench goes a step further by providing predefined default folders for specific types of notes. When you create a note of a certain category (e.g., meeting minutes, project ideas, personal journal), it automatically gets saved in the appropriate folder.
   - In contrast, a default Obsidian vault does not have these predefined locations. Users typically organise their notes manually into folders they create themselves.
+- Colour-coded Graph View for Easy Identification
+  - BrainBench introduces a colour-coded graph view that enhances visual navigation. Notes of different types are represented using distinct colours, making it easier to identify related content.
+- Custom Dashboard for Easy Access and Overview
+  - BrainBench offers a custom dashboard that provides users with a centralised hub for accessing their vault. This dashboard typically includes:
+    - Quick links to frequently accessed notes or folders.
+    - Overview of recent activity, such as recently modified notes.
 
 # Folder structure
+
+## Kanban 
+
+## Dashboards
+
+## Moc
+
+## My Notes
+
+## Chronicle
+
+## Resources
+
+## System
+
+## Tags
+
+## Canvas
+
+## Workbench
+
+## Archive
+
+## People
