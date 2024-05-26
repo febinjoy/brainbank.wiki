@@ -186,4 +186,8 @@ This is a plugin for Obsidian that allows you to merge notes selected in the con
 
 ![image](https://github.com/febinjoy/brainbank/assets/5850455/34b2663e-3c9d-4d7d-877d-e9ef94372b42)
 
+# PlantUML
+
+I am a developer and I often find the need to include UML diagrams in my notes or documents. O havbe been using PlantUML for ages now and this list would not be complete withouut the PlantUML plugin. Please refer to https://github.com/joethei/obsidian-plantuml for details on the plugin and https://plantuml.com/ to know more about PlantUML.
+
 Please visit the `Hotkeys` section in the settings to see the complete list of keyboard shortcuts.  
